@@ -1,0 +1,3 @@
+## Projeto To-do list no terminal
+
+- Projeto de fazer uma to de list em python...
